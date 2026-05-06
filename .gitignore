@@ -1,0 +1,22 @@
+# Rust
+server/target/
+
+# Node / React
+client/node_modules/
+client/dist/
+client/dist-ssr/
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.sw?
